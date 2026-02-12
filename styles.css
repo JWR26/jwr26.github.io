@@ -1,0 +1,64 @@
+/* override browser default */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* use viewport-relative units to cover page fully */
+body {
+  height: 100vh;
+  width: 100vw;
+}
+
+/* include border and padding in element width and height */
+* {
+  box-sizing: border-box;
+}
+
+/* full-sized  container that fills up the page */
+.background-div {
+    height: 100%;
+    width: 100%;
+
+    /* example padding, font-size, background, etc */
+    padding: 10px;
+    font-size: 20px;
+    background:linear-gradient(darkblue, black);
+    position: relative;
+}
+
+.tile {
+    position: absolute;
+    width: 90%;
+    height: 70%;
+    margin: auto;
+    top: 15%;
+    left: 5%;
+    border-radius: 16px;
+    background: black;
+    box-shadow: 0px 0px 120px  rgba(0, 0, 139, 0.185);
+    border-color: black;
+    color: white;
+        /* example padding, font-size, background, etc */
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 20px;
+}
+
+.topbar {
+    font-size: 20px;
+    border-color: white;
+    border-bottom-width: 2px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 10;
+  padding: 10;
+  display: flex;
+}
+
+.wide {
+    display:block;
+}
